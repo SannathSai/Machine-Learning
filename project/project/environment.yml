@@ -1,0 +1,11 @@
+name: students-worldwide-pyspark
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - openjdk=11
+  - pyspark=3.5.0
+  - pandas
+  - numpy
+  - matplotlib
+  - pytest

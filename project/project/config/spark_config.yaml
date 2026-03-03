@@ -1,0 +1,20 @@
+spark:
+  app_name: Students-Worldwide-Scalable-ML-Pipeline
+  master: local[*]
+
+  resources:
+    executor_memory: 4g
+    driver_memory: 4g
+    executor_cores: 2
+
+  sql:
+    shuffle_partitions: 200
+    adaptive_enabled: true
+
+  io:
+    storage_level: MEMORY_AND_DISK
+    file_format: csv
+
+  tuning:
+    sample_fraction: 0.15
+    random_seed: 42

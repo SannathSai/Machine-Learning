@@ -1,0 +1,52 @@
+{
+    "project_name": "Student Dataset Analytics",
+    "data_source": {
+        "type": "csv",
+        "path": "students_worldwide_100k.csv"
+    },
+    "dashboards": [
+        {
+            "name": "Data Quality & Pipeline Monitoring",
+            "visualizations": [
+                "Total Records",
+                "Country-wise Records",
+                "Missing City/State Check",
+                "University-wise Record Count"
+            ]
+        },
+        {
+            "name": "Model Performance & Feature Importance",
+            "visualizations": [
+                "Degree Distribution",
+                "Specialization Distribution",
+                "Course Frequency",
+                "University vs Degree Matrix"
+            ]
+        },
+        {
+            "name": "Business Insights & Recommendations",
+            "visualizations": [
+                "Top Universities by Enrollment",
+                "Country-wise Enrollment",
+                "Degree Popularity",
+                "Specialization by Country"
+            ]
+        },
+        {
+            "name": "Scalability & Cost Analysis",
+            "visualizations": [
+                "Records per University",
+                "Records per Country",
+                "City-level Data Volume",
+                "University Data Concentration",
+                "Degree-wise Data Volume"
+            ]
+        }
+    ],
+    "design_principles": [
+        "No calculated fields",
+        "No binning",
+        "Simple aggregations only",
+        "Performance-optimized visuals"
+    ]
+}

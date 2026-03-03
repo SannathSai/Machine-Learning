@@ -1,0 +1,57 @@
+{
+    "dataset_name": "students_worldwide",
+    "format": "csv",
+    "description": "Schema definition for the Students Worldwide dataset",
+    "columns": [
+        {
+            "name": "student_rollno",
+            "type": "integer",
+            "nullable": false
+        },
+        {
+            "name": "student_name",
+            "type": "string",
+            "nullable": true
+        },
+        {
+            "name": "degree",
+            "type": "string",
+            "nullable": true
+        },
+        {
+            "name": "specialization",
+            "type": "string",
+            "nullable": true
+        },
+        {
+            "name": "course_names",
+            "type": "string",
+            "nullable": true
+        },
+        {
+            "name": "subjects_marks",
+            "type": "string",
+            "nullable": true
+        },
+        {
+            "name": "country",
+            "type": "string",
+            "nullable": true
+        },
+        {
+            "name": "state",
+            "type": "string",
+            "nullable": true
+        },
+        {
+            "name": "city",
+            "type": "string",
+            "nullable": true
+        },
+        {
+            "name": "university_name",
+            "type": "string",
+            "nullable": true
+        }
+    ]
+}
